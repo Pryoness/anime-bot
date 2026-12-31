@@ -2,9 +2,9 @@
 
 A game companion for organizing player profiles, reaction choices and puzzle practice.
 
-## Edition 1
+## Edition 2
 
-Profile preferences · Game rules · Reaction library · Puzzle practice · Player dashboard · Welcome screen · Desktop companion
+Player dashboard
 
 ## Features
 

@@ -1,5 +1,11 @@
 # Editions
 
+## Anime Bot · Edition 2
+
+Updated features
+
+- **Player dashboard** — Brings profiles, schedules, reaction choices and puzzle boards into a shared view.
+
 ## Anime Bot · Edition 1
 
 Included features

@@ -1,5 +1,11 @@
 # Editions
 
+## Anime Bot · Edition 8
+
+Updated features
+
+- **Profile preferences** — Keeps preferences together for each player and checks changes before saving them.
+
 ## Anime Bot · Edition 7
 
 Updated features

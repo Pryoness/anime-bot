@@ -1,5 +1,11 @@
 # Editions
 
+## Anime Bot · Edition 11
+
+Updated features
+
+- **Desktop companion** — Adds familiar desktop menus for moving between views and saving a local copy.
+
 ## Anime Bot · Edition 10
 
 Updated features

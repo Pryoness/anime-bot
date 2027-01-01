@@ -2,7 +2,7 @@
 
 A game companion for organizing player profiles, reaction choices and puzzle practice.
 
-## Edition 6
+## Edition 7
 
 Desktop companion
 

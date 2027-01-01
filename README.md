@@ -2,9 +2,9 @@
 
 A game companion for organizing player profiles, reaction choices and puzzle practice.
 
-## Edition 8
+## Edition 9
 
-Profile preferences
+Player dashboard
 
 ## Features
 
